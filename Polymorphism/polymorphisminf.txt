@@ -1,0 +1,12 @@
+What is Polymorphism?
+Polymorphism means “many forms” — the same method name can work differently depending on the object that calls it.
+
+In OOP, it allows different classes to define methods with the same name, and the correct method is called based on the object’s type at runtime.
+
+Why Use Polymorphism?
+Flexibility – Code works with different types of objects without knowing their exact class.
+
+Reusability – Same function name, different behaviors.
+
+Clean code – Avoids big if-else type checks.
+polymorphism has two forms - method overriding and ducktyping

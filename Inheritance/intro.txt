@@ -1,0 +1,31 @@
+Alright — let’s go step-by-step on inheritance in Python.
+
+What is Inheritance?
+Inheritance is an OOP feature where a child class (also called a derived class or subclass) can acquire attributes and methods from a parent class (also called a base class or superclass).
+
+It allows code reuse and supports polymorphism.
+
+Think of it like:
+A child inherits characteristics (hair color, height) from parents but can also have its own unique traits.
+
+Why Use Inheritance?
+Code reusability – Avoid rewriting the same code in multiple places.
+
+Organization – Create a general parent class and specialized child classes.
+
+Extensibility – Add new features to subclasses without changing the base class.
+
+Polymorphism – Use a common interface for different object types.
+
+Types of Inheritance in Python
+Python supports several kinds of inheritance:
+
+Single Inheritance – One parent, one child.
+
+Multiple Inheritance – A child inherits from more than one parent class.
+
+Multilevel Inheritance – A class inherits from a class, which itself inherits from another class.
+
+Hierarchical Inheritance – Multiple child classes inherit from the same parent.
+
+Hybrid Inheritance – Combination of two or more types of inheritance.
